@@ -1,7 +1,7 @@
 ### Housekeeping
 
-* Email us: icml2017pc@gmail.com
-* CMT: https://cmt.research.microsoft.com/ICML2017
+* Email us: icml2018pc@gmail.com
+* CMT: https://cmt.research.microsoft.com/ICML2018
 * TPMS: http://torontopapermatching.org
 * Please make sure email@msr-cmt.org is white-listed in your email client so that emails from CMT does not get sent to spam.
 
@@ -46,7 +46,7 @@ What does above average and below average mean?
 * There is a discussion facility in CMT which you can use to raise issues or voice your opinions about the quality of the submission to discuss with reviewers and area chair.
 
 
-### Apr 27-May 3: finalise decisions
+### Apr 27-May 3: finalize decisions
 
 
 ### May 12: notifications posted
