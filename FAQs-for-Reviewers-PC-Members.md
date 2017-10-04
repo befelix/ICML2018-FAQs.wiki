@@ -20,14 +20,14 @@ Yes please.  If you don't, there is a much higher chance you will end up with pa
 
 ### How do I enter my reviewer information into CMT?
 
-* log in to CMT: https://cmt.research.microsoft.com/ICML2017/
+* log in to CMT: https://cmt.research.microsoft.com/ICML2018/
 * Select Reviewer Role
 * You will see a red information banner at top of page asking you to enter Reviewer Type, Subject Area, and Conflict Domains.
 
 ### Can you help me change my email address on CMT?
 
 We cannot do this for you.  You can do it yourself easily:
-* log in to CMT: https://cmt.research.microsoft.com/ICML2017/
+* log in to CMT: https://cmt.research.microsoft.com/ICML2018/
 * Click on your name in top right corner, then `Edit Contact Information`.
 * Enter your current password to confirm your identity, and your new email address.
 
@@ -43,7 +43,7 @@ This is likely because there was a separate account already registered with CMT 
 1. Log in to CMT using email address A.
 1. Change the email address associated to that to B.
 
-If the above does not success for you, please email icml2017pc@gmail.com and we are happy to help.
+If the above does not success for you, please email icml2018pc@gmail.com and we are happy to help.
 
 ### What do above and below average mean?
 
