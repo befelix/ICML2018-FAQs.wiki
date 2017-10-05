@@ -1,4 +1,4 @@
-### Important Coordinates
+### Important Resources
 
 * Email us: icml2018pc@gmail.com
 * CMT: https://cmt.research.microsoft.com/ICML2018
@@ -7,4 +7,4 @@
 
 ### Feb 9: Submission deadline
 
-More information will be posted in due course.
+More information TBA
