@@ -1,3 +1,7 @@
+### What do you mean by "Program Committee Member"?
+
+We mean reviewer.  Area chairs are called senior program committee members.
+
 ### What is the Toronto Paper Matching System (TPMS)?
 
 TPMS is a system developed by Laurent Charlin and Rich Zemel for automatically matching submissions and reviewers.  It is an integral part of ML conferences due to the growth in size in recent years, making manual assignments impractical.  TPMS uses topic models and collaborative filtering techniques to provide fine-grained recommendations, and provides higher quality automatic assignments than the default CMT system which only uses coarse-grained subject area information and noisy bidding information.
@@ -7,8 +11,6 @@ TPMS can be accessed at: http://torontopapermatching.org
 ### How do I register with the Toronto Paper Matching System (TPMS)?
 
 TPMS can be accessed at: http://torontopapermatching.org
-
-The URL is different from last year.
 
 You can follow instructions on the TPMS website to register an account and input or update your paper list.  The `Login` and `Register` links are at the top left of the default page.
 
@@ -20,7 +22,7 @@ Yes please.  If you don't, there is a much higher chance you will end up with pa
 
 ### How do I enter my reviewer information into CMT?
 
-* log in to CMT: https://cmt.research.microsoft.com/ICML2018/
+* Log in to CMT: https://cmt.research.microsoft.com/ICML2018/
 * Select Reviewer Role
 * You will see a red information banner at top of page asking you to enter Reviewer Type, Subject Area, and Conflict Domains.
 
@@ -51,11 +53,4 @@ We take both to mean average (not too bad, not great either).  The distinction i
 
 ### What are the key dates for reviewing process?
 
-* Feb 24: Submission deadline
-* Feb 27-Mar 2: AC and reviewer bidding
-* Mar 6-10: paper assignments
-* Mar 11-Apr 7: reviewing
-* Apr 14-21: author feedback
-* Apr 8-26: discussion period
-* Apr 27-May 3: finalise decisions
-* May 12: notifications posted
+TBA
