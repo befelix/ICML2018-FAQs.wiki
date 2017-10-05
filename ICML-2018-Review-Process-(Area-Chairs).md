@@ -7,4 +7,4 @@
 
 ### Feb 9: Submission deadline
 
-More information TBA.
+More information TBA
