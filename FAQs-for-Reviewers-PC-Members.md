@@ -33,7 +33,7 @@ We cannot do this for you.  You can do it yourself easily:
 * Click on your name in top right corner, then `Edit Contact Information`.
 * Enter your current password to confirm your identity, and your new email address.
 
-If you already have a separate account under the address that you want to use (so that CMT disallows you from changing the email addresses to each other), let us know and we will give reviewer role to the account you want to use.
+If you already have a separate account under the address that you want to use (so that CMT disallows you from changing the email addresses to each other), let us know and we will add the reviewer role to the account you want to use.
 
 ### When I try to change my email address as you suggested CMT says "Problems updating your email".  Help!
 
@@ -45,11 +45,7 @@ This is likely because there was a separate account already registered with CMT 
 1. Log in to CMT using email address A.
 1. Change the email address associated to that to B.
 
-If the above does not success for you, please email icml2018pc@gmail.com and we are happy to help.
-
-### What do above and below average mean?
-
-We take both to mean average (not too bad, not great either).  The distinction is as follows: if one were forced to decide whether to accept that paper at ICML based solely on that criteria, would one accept it?
+If the above does not work for you, please email icml2018pc@gmail.com and we are happy to help.
 
 ### What are the key dates for reviewing process?
 
