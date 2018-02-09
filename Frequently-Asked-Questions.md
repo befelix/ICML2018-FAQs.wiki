@@ -47,6 +47,10 @@ This is likely because there was a separate account already registered with CMT 
 
 If the above does not work for you, please email icml2018pc@gmail.com and we are happy to help.
 
+### How can I upload supplementary material
+
+You can upload supplementary material only after you have submitted the paper. Right after the paper is submitted, you will see an overview of submitted paper in your CMT console, with the option of uploading supplementary material as a zip-compressed folder. 
+
 ### What are the key dates for reviewing process?
 
 TBA
