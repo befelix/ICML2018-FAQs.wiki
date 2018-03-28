@@ -54,3 +54,17 @@ You can upload supplementary material only after you have submitted the paper. R
 ### What are the key dates for reviewing process?
 
 TBA
+
+### What questions do reviewers need to address in the review form?
+
+1. Summary of the paper (Summarize the main claims/contributions of the paper)
+2. Clarity (Assess the clarity of the presentation and reproducibility of the results) 
+3. Significance (Does the paper contribute a major breakthrough or an incremental advance?)
+4. Correctness (Is the paper technically correct?)
+5. Overall Rating (Score)
+6. Detailed comments.  (Explain the basis for your ratings while providing constructive feedback.)
+7. Reviewer confidence
+8. Among the papers you’ve reviewed for this years conference, where does this paper rank? (Dropdown: Top 15%, 16-30%, 31-50%, Lowest 50%)
+9. Do you predict that other reviewers will recommend acceptance of this paper (None of them, at least one of them, all of them)?
+10. Confidential Comments (not visible to authors)
+11. (After author rebuttal) Please acknowledge that you have read the rebuttal.  If your opinion has changed, please summarize the main reasons below.
