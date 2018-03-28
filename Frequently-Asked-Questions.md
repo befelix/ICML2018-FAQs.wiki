@@ -58,7 +58,11 @@ TBA
 ### What questions do reviewers need to address in the review form?
 
 1. Summary of the paper (Summarize the main claims/contributions of the paper)
-2. Clarity (Assess the clarity of the presentation and reproducibility of the results) 
+2. Clarity (Assess the clarity of the presentation and reproducibility of the results)
+* Excellent (Easy to follow)
+* Above Average
+* Below Average
+* Poor (Hard to follow)
 3. Significance (Does the paper contribute a major breakthrough or an incremental advance?)
 4. Correctness (Is the paper technically correct?)
 5. Overall Rating (Score)
