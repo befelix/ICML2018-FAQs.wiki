@@ -53,7 +53,18 @@ You can upload supplementary material only after you have submitted the paper. R
 
 ### What are the key dates for reviewing process?
 
-TBA
+* March 5: Reviewing opens
+* March 23: Reviews 1-3 due
+* March 26: Area chairs select papers for the 4th review
+* April 9: The 4th review due
+* April 11: Authors get reviews and begin to respond
+* April 17: Author responses due and reviewer discussion period starts
+* April 24: Reviewer discussion period ends
+* April 30: Area chair decisions due
+* May 11: Author notification
+* May 17: Workshop paper submission starts
+* May 31: Workshop paper notification
+* July 10: Conference starts
 
 ### What questions do reviewers need to address in the review form?
 
