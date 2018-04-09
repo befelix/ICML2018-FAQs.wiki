@@ -63,9 +63,9 @@ You can upload supplementary material only after you have submitted the paper. R
 | April 17 | Author responses due and reviewer discussion period starts |
 | April 24 | Reviewer discussion period ends |
 | April 30 | Area chair decisions due |
-| May 11 | Author notification |
+| Mid-May | Author notification |
 | May 17 | Workshop paper submission starts |
-| May 31 | Workshop paper notification |
+| End of May / Beginning of June | Workshop paper notification |
 | July 10 | Conference starts |
 
 ### What questions do reviewers need to address in the review form?
